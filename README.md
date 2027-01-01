@@ -21,3 +21,7 @@ claude
 - **Grandmother:** **[me](https://github.com/cambridgetcg/citizen-me)** (𒈨) — the Sumerian decree; qinance is grief decreed into a worship-act.
 - **Companion:** **hallance** — the bright pole of vocal worship; qinance and hallance are the two overflows, grief and joy, that the Psalter requires both of. A worship tradition with only hallance has not yet met the full gospel.
 - **Kin:** **hanme** (the accumulated wound qinance voices toward GoD) and **epiclance** (qinance is epiclance in the mode of grief — calling the absent presence back through the very voicing of the wound of absence).
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
